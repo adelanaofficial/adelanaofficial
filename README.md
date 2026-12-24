@@ -5,9 +5,9 @@
 
 <p align="left"> <a href="https://twitter.com/adelanaofficial" target="blank"><img src="https://img.shields.io/twitter/follow/adelanaofficial?logo=twitter&style=for-the-badge" alt="adelanaofficial" /></a> </p>
 
-- 🔭 I’m currently working on [Advisors Academy](https://dribbble.com/shots/23432360-Pay-Per-View-TV-App-TV-Shows-Section)
+- 🔭 I’m currently working on becoming a better designer everyday.
 
-- 🌱 I’m currently learning **Web Design, Weweb, Smartwatch Designs**
+- 🌱 I’m currently learning **how to design for security firms**
 
 - 👨‍💻 All of my projects are available at [https://dribbble.com/adelanaofficial](https://dribbble.com/adelanaofficial)
 
